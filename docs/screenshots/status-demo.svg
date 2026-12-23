@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="475" viewBox="0 0 1000 475" role="img" aria-labelledby="title desc">
+<title id="title">BotControl read-only tool preview</title><desc id="desc">Synthetic service-status call and verified mocked response.</desc>
+<rect width="1000" height="475" rx="18" fill="#111827"/>
+<rect x="1" y="1" width="998" height="54" rx="18" fill="#202c42"/>
+<circle cx="27" cy="27" r="7" fill="#fb7185"/><circle cx="50" cy="27" r="7" fill="#fbbf24"/><circle cx="73" cy="27" r="7" fill="#34d399"/>
+<text x="100" y="33" fill="#dbeafe" font-family="system-ui,sans-serif" font-size="17">BOTCONTROL / SYNTHETIC MCP SESSION</text>
+<rect x="27" y="79" width="946" height="365" rx="11" fill="#0b1220" stroke="#304058"/>
+<text xml:space="preserve" x="48" y="112" fill="#e7ebf3" font-family="monospace" font-size="19">$ MCP tool call: get_service_status</text>
+<text xml:space="preserve" x="48" y="139" fill="#8bd5ff" font-family="monospace" font-size="19">  host: &quot;example-node&quot;</text>
+<text xml:space="preserve" x="48" y="166" fill="#8bd5ff" font-family="monospace" font-size="19">  service: &quot;example-worker.service&quot;</text>
+<text xml:space="preserve" x="48" y="193" fill="#e7ebf3" font-family="monospace" font-size="19"></text>
+<text xml:space="preserve" x="48" y="220" fill="#6ee7b7" font-family="monospace" font-size="19">✓ Read-only allowlist matched</text>
+<text xml:space="preserve" x="48" y="247" fill="#e7ebf3" font-family="monospace" font-size="19">{</text>
+<text xml:space="preserve" x="48" y="274" fill="#e7ebf3" font-family="monospace" font-size="19">  &quot;ok&quot;: true,</text>
+<text xml:space="preserve" x="48" y="301" fill="#e7ebf3" font-family="monospace" font-size="19">  &quot;exit_code&quot;: 0,</text>
+<text xml:space="preserve" x="48" y="328" fill="#e7ebf3" font-family="monospace" font-size="19">  &quot;output&quot;: &quot;active\n&quot;</text>
+<text xml:space="preserve" x="48" y="355" fill="#e7ebf3" font-family="monospace" font-size="19">}</text>
+<text xml:space="preserve" x="48" y="382" fill="#e7ebf3" font-family="monospace" font-size="19"></text>
+<text xml:space="preserve" x="48" y="409" fill="#a5b4ca" font-family="monospace" font-size="19">No SSH connection was made. Mock response.</text>
+</svg>

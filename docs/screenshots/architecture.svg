@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="390" viewBox="0 0 1000 390" role="img" aria-labelledby="title desc">
+<title id="title">BotControl architecture</title><desc id="desc">Read-only stdio MCP service checks an operator allowlist before bounded local or SSH operations.</desc>
+<rect width="1000" height="390" rx="18" fill="#111827"/>
+<g font-family="system-ui,sans-serif" font-size="16" fill="#dbeafe">
+<text x="32" y="43" font-size="23" font-weight="700">A scoped path from client to host</text>
+<text x="32" y="67" fill="#9baec8">Read-only by design · no generic shell · no inbound listener</text>
+</g>
+<defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0 0L9 3L0 6Z" fill="#7dd3fc"/></marker></defs>
+<g fill="none" stroke="#7dd3fc" stroke-width="2.5" marker-end="url(#arrow)">
+<path d="M200 177H242"/><path d="M420 177H462"/><path d="M664 177H706"/><path d="M791 221V268"/><path d="M706 301H664"/>
+</g>
+<g stroke="#3b556e" stroke-width="1.5" fill="#18263a">
+<rect x="30" y="131" width="170" height="90" rx="12"/><rect x="242" y="131" width="178" height="90" rx="12"/>
+<rect x="462" y="131" width="202" height="90" rx="12" stroke="#6ee7b7"/><rect x="706" y="131" width="264" height="90" rx="12"/>
+<rect x="706" y="268" width="264" height="75" rx="12"/><rect x="462" y="268" width="202" height="75" rx="12"/>
+</g>
+<g fill="#e7ebf3" font-family="system-ui,sans-serif" font-size="16" text-anchor="middle">
+<text x="115" y="163" font-weight="700">MCP client</text><text x="115" y="191" fill="#a5b4ca">stdio JSON-RPC</text>
+<text x="331" y="163" font-weight="700">Validate request</text><text x="331" y="191" fill="#a5b4ca">typed parameters</text>
+<text x="563" y="163" font-weight="700" fill="#6ee7b7">Explicit allowlist</text><text x="563" y="191" fill="#a5b4ca">host • operation • unit</text>
+<text x="838" y="163" font-weight="700">Fixed read operation</text><text x="838" y="191" fill="#a5b4ca">local or verified SSH</text>
+<text x="838" y="298" font-weight="700">Output limits</text><text x="838" y="321" fill="#a5b4ca">timeout • redaction</text>
+<text x="563" y="298" font-weight="700">Return result</text><text x="563" y="321" fill="#a5b4ca">audit metadata only</text>
+</g>
+<text x="33" y="307" fill="#9baec8" font-family="system-ui,sans-serif" font-size="15">Operator owns configuration.</text>
+<text x="33" y="332" fill="#9baec8" font-family="system-ui,sans-serif" font-size="15">Tool results are untrusted data.</text>
+</svg>
