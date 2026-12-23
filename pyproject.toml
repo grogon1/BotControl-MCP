@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "botcontrol-mcp"
+version = "0.1.0"
+description = "Operator-allowlisted, read-only MCP for service and host monitoring"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+dependencies = ["mcp>=1.12,<2"]
+
+[project.scripts]
+botcontrol-mcp = "botcontrol_mcp:main"
+
+[tool.setuptools]
+py-modules = ["botcontrol_mcp", "botcontrol_config", "botcontrol_ops"]

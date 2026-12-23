@@ -1,0 +1,16 @@
+{
+  "hosts": {
+    "local-node": {
+      "kind": "local",
+      "operations": ["disk_usage"],
+      "services": []
+    },
+    "example-node": {
+      "kind": "ssh",
+      "ssh_target": "operator@host.example",
+      "ssh_port": 22,
+      "operations": ["service_status"],
+      "services": ["example-worker.service"]
+    }
+  }
+}

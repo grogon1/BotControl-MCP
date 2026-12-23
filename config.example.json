@@ -1,0 +1,5 @@
+{
+  "mode": "read-only",
+  "timeout_seconds": 8,
+  "max_output_bytes": 32768
+}
