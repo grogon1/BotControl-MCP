@@ -1,5 +1,7 @@
 # BotControl MCP
 
+**[Project ecosystem showcase](https://showcase-gallery.replit.app/)** — see BotControl MCP alongside [BotHub](https://github.com/grogon1/BotHub), including a synthetic interactive dashboard demo, and [Market Scanner & Paper-Trader](https://github.com/grogon1/Market-Scanner-Paper-Trader).
+
 ![Synthetic read-only MCP tool preview](docs/screenshots/status-demo.svg)
 
 ![BotControl architecture](docs/screenshots/architecture.svg)
